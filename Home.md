@@ -1,4 +1,4 @@
-## Welcome to the Asterium wiki.
+## Welcome to the Asterium wiki!
 
 Here you can find relevant docs to the game, its systems, and--if I don't slack off--an explanation of its (probably nonsensical) codebase!
 
