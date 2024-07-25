@@ -10,7 +10,7 @@ Obviously, this scope sounds huge, because it is. I do not expect to finish even
 
 -Ryan :D
 
-### Inspirations for the project include:
+### Inspirations:
 - [Dwarf Fortress](http://www.bay12games.com/dwarves/) by Bay 12 Games
 - [Space Station 14](https://github.com/space-wizards/space-station-14) by Space Wizards Federation (open-source)
 - [Stellaris](https://store.steampowered.com/app/281990/Stellaris/) by Paradox Interactive
